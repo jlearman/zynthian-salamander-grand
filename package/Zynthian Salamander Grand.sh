@@ -2,8 +2,7 @@
 
 DST_DIR="$ZYNTHIAN_DATA_DIR/soundfonts/sfz/Pianos"
 DIRNAME="Zynthian Salamander Grand"
-REPO="zynthian-salamander-grand"
-DOWNLOAD_URL="https://github.com/jlearman/$REPO/archive/refs/heads/main.zip"
+DOWNLOAD_URL="https://github.com/jlearman/zynthian-salamander-grand/archive/refs/heads/main.zip"
 
 do_install() {
     set -ex
@@ -12,15 +11,15 @@ do_install() {
     wget -q "$DOWNLOAD_URL"
     unzip -q "main.zip"
     rm -rf "main.zip"
-    rm -rf "$REPO-main/package"
-    mv "$REPO-main" "$DIRNAME"
+    rm -rf "zynthian-salamander-grand-main/package"
+    mv "zynthian-salamander-grand-main" "Zynthian Salamander Grand"
     set +x
     echo "installed"
 }
 
 do_uninstall() {
     if [[ $(is_installed) == "installed" ]]; then
-        rm -rf "$DST_DIR"
+        rm -rf "$DST_DIR/$DIRNAME"
         echo "uninstalled"
     else
         echo "not installed"
@@ -42,4 +41,3 @@ elif [[ "$1" == "uninstall" ]]; then
 elif [[ "$1" == "installed" ]]; then
     echo $(is_installed)
 fi
-
