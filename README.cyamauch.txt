@@ -5,41 +5,139 @@
     https://www.ir.isas.jaxa.jp/~cyamauch/AccurateSalamander/
 
     Free SFZ 48kHz/24bit Accurate Grand Piano Soundbanks
+    comprising 16 note layers, 3 release layers, and mechanical noise samples
 
 -------------------------------------------------------------------------------
+
+The Accurate-Salamander Project is remastering existing sampled sound source 
+sets to produce new SFZ grand piano soundbanks of instrument maker-level 
+quality, using a physics-based approach.  The "homogeneity" and "continuity" of
+volume, overtone, envelope, and delay, which are directly related to ease of 
+control, which is important for performers who handle delicate expressions, 
+are thoroughly pursued. 
+
+The Salamander Grand (the widely used SFZ soundbank) with its high recording 
+quality was used as the original source set.  We meticulously remastered 638 
+of the 641 constituent files (comprising 16 note layers, 3 release layers, and 
+mechanical noise samples), excluding only the pedal noise.  We spend a great 
+deal of time setting up and adjusting the processing system in order to achieve
+perfect quality (at the limit level of specifications).  In addition to minimal
+filtering to preserve the original tone, spot noise that may have been caused 
+by the recording was removed, vibratory noise from sources other than the 
+hammers and strings was eliminated, and extensive restoration was performed to
+adjust the tone caused by the condition of the piano used for sampling 
+(deteriorated hammers, lack of tuning, etc.) and to correct fatal problems. 
+
+Version 6.2 resolves almost all problems found in the WAV and SFZ files of the 
+original Salamander Grand.  It also features significantly enhanced MIDI 
+control changes, allowing for full utilization of the recorded WAV samples
+---including release and noise samples. 
+
+The project offers the following four soundbanks:
+
+- Soundbank#0: Accurate-Salamander Grand Piano
+
+  Homogeneity and continuity were thoroughly pursued without changing the tone 
+  of the original Salamander Grand as much as possible.  The bright YAMAHA C5 
+  tone is accurately reproduced. 
+
+- Soundbank#1: Twilight-Salamander Grand Piano
+
+  The low velocity side of soundbank#0 was adjusted softly.
+
+- Soundbank#2: Moonlight-Salamander Grand Piano
+
+  This provides softer sound than soundbank#1.
+  Inherits the sound of soundbank#0 in high velocity. 
+
+- Soundbank#3: Noct-Salamander Grand Piano
+
+  This is the most gentle soundbank and is suitable for relaxation music and 
+  accompaniment.
 
 
 *** How to use
 
 Choose from three different SFZ file types to suit your needs:
 
-- SFZ in sfz_daw directory
+- SFZ in sfz_daw/ directory
 
   A set of SFZ files for general use.
   "Damper Pedal Resonance" is available, but "Half Pedaling" is unavailable.
-  The player software outputs the sound with velocity=1.
+  The player software outputs the sound with velocity=1.  The note-on latency 
+  is 0.015s.
   Suitable for use with DAWs.
 
-- SFZ in sfz_live directory
+- SFZ in sfz_live/ directory
 
   These are SFZ files for those who want realistic piano behavior.
   Both "Damper Pedal Resonance" and "Half Pedaling" are available.
+  The reproduction of release and resonance characteristics of "Half Pedaling" 
+  is based on the YAMAHA Disklavier grand piano.
   At velocity=1, there is no sound, as if the hammer is not hitting the string.
-  At velocity=2 or higher, the player software outputs the sound.  Suitable 
-  for live piano performance.
+  At velocity=2 or higher, the player software outputs the sound.  The note-on 
+  latency is 0.0s.  Suitable for live piano performance.
   Half pedaling is available with sforzando and Sfizz.  SFZ files use ARIA 
   extensions, so there may be limited software that works properly.
 
-- SFZ in sfz_minimum directory
+- SFZ in sfz_minimum/ directory
 
   Use this if you want to minimize PC resource consumption or if you want to 
   use player software that does not support SFZ v2.
-  Settings for "Hammer Noise," "Pedal Noise," "Sampled Release," and 
-  "Pedal Resonance" are all omitted.
+  The note-on latency is 0.015s.  Settings for "Hammer Noise," "Pedal Noise," 
+  "Sampled Release," and "Pedal Resonance" are all omitted.
   "Half pedaling" can be used by enabling the commented-out section.
 
 Multiple SFZ files in above directories with different bass/treble balance are
 included.  Please try the one with "Recommended" in the file name first.
+
+For the SFZ files located in sfz_daw/ and sfz_live/, the following MIDI control
+changes are available: 
+
+ - CC20 "Sampled Release"
+   Default: Off (v=0)
+   Range: Off, -12 ... -0dB
+
+ - CC21 "Hammer Noise"
+   Default: Off (v=0)
+   Range: Off, -12 ... -0dB
+
+ - CC22 "Pedal Noise"
+   Default: Off (v=0)
+   Range: Off, -12 ... -0dB
+
+ - CC23 "Pedal Resonance"
+   Default: Off (v=0)
+   Range: Off, -12 ... -0dB
+
+ - CC24 "Note Attenuation"
+   Default: Off (v=0)
+   Range: -0 ... -48dB, -Inf
+
+For software that does not fully support SFZ v2, the use of CC20-CC23 often 
+causes problems with damper pedal (CC64) processing; therefore, it is 
+recommended not to use these control changes (i.e., keep them set to 0). 
+
+The following is available for all SFZ files.  The "Half" behavior for the 
+"Sus Pedal" is effective only for SFZ files within sfz_live/.
+
+ - CC64 "Sus Pedal"
+   Range: Off (v=0...22), Half (v=23...63), On (v=64...127)
+
+ - CC72 "Release Length"
+   Default: 0.5s (v=0)
+   Range: 0.5s ... 2.5s
+
+ - CC99 "Veltrack"
+   Default: 98.5 (v=0)
+   Range: 98.5 ... 48.5
+
+Recommended values for "Pedal Resonance" (CC23) are provided below:
+
+ - Accurate-Salamander: CC23=127 (-0dB)
+ - Twilight-Salamander: CC23=95 (-3dB)
+ - Moonlight-Salamander: CC23=75 (-5dB)
+ - Noct-Salamander: CC23=53 (-7dB)
 
 
 *** Technical info
@@ -328,6 +426,52 @@ V6.1 (Nov.14,2025)
 V6.1a (Dec.9,2025)
 * Volume of "Damper Pedal Resonance" is controllable by CC23.
   (Thanks to Timelessberry <https://timelessberry.com/>)
+V6.2 (Sep.29,2026)
+* Volume of the WAV files was normalized.  Accordingly, AMP_VELTRACK has been
+  changed to 98.5.
+* Appended CC99: The amp_veltrack value can be adjusted between 98.5 and 48.5.
+* Unified pronunciation latency:
+  0.0[s] for sfz_live/ and 0.015[s] for sfz_{daw/minimum}.
+  (Thanks to Jeff Learman @ SFZ Instruments Organization)
+* Fixed a bug of Hammer Noise when using CC64:
+  "trigger=release" -> "group=xxx trigger=release_key"
+  (Thanks to Hashimoi <https://lit.link/hashimoi>)
+* Appended CC24 "Note Attenuation" and volume control of "Sampled Release",
+  "Hammer Noise" and "Pedal Noise" (CC20, CC21 and CC22) for SFZ files
+  in sfz_daw/ and sfz_live/ directories.
+  To enable them, set CCxx=1...127 respectively.  They are disabled (CCxx=0)
+  by default.
+  (Thanks to Hashimoi <https://lit.link/hashimoi>)
+* Remastered the WAV files for the "Sampled Release" (harm*.wav); removed
+  almost all noise and normalized the volume levels.
+* Updated the "Sampled Release" settings within the SFZ files to reproduce
+  more realistic release behavior.
+* Unified pronunciation latency of Hammer Noise (rel*.wav).
+* Removed the loud noise (footsteps) in the C4v15 sample.
+  (Thanks to Kuu <https://x.com/kuu_tele>)
+* Fixed a bug (SFZ code) that prevents Sfizz from playing sounds that include
+  pedal resonance.
+  (Thanks to Kuu <https://x.com/kuu_tele>)
+V6.2a (Oct.14,2026)
+* Adjusted pronunciation latency with greater precision.
+* Volume amplification of harm*.wav and pedal*.wav for converting them into 
+  16-bit WAV/FLAC files.
+V6.2c (Nov.10,2026)
+* Adjusted the decay and overtones of harm{LA1,LC2,SA1,SC2}.wav.
+* Fixed the occurrence of unnatural high-freq. components in harmLF#1.wav.
+* Improved the continuity of overtones: A0v2, C1v2, D#1v2, A1v2, C2v2, 
+  C2v3, D#2v2, D#2v3, D#4v1, D#4v2 and D#4v3 are adjusted.
+* Updated SFZ files:
+ - Fixed simple bug in "Sampled Release" section:
+   "lokey=20 hikey=22" -> "lokey=21 hikey=22"
+ - Improved the continuity of "Pseudo Pedal Resonance":
+   changed key_offset for keys 62-70: "-9,+9" -> "-6,+6"
+V6.2e (Nov.12,2026)
+* Fixed clicking noise when using SFZ files in sfz_live/: 
+  Appended ampeg_attack=0.001 to the <global> section.
+  (Thanks to Cagkan C. Bircan <https://www.instagram.com/between_the_folds>)
+* Improved "Pseudo Pedal Resonance": enhanced volume continuity and extended 
+  the supported range up to key 108 (covering all keys).
 
 
 *** Licence:
