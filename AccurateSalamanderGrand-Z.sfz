@@ -16,6 +16,8 @@
 //=====================================
 
 // Changes for Zynthian:
+// - Converted samples to 16 bits. This saves lots of space for FLAC files,
+//   reducing usage from 755MB to 235MB.
 // - Increased max amount of each feature, so it can be easily heard, since it
 //   can be dialed back to a reasonable level using the CC.
 // - Release length is adjusted across the keyboard: longer release for
