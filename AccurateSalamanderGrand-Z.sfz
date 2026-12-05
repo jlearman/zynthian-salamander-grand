@@ -110,7 +110,7 @@ v127=1
 //Notes
 
 <master> ampeg_release_oncc72=2
-ampeg_release=1.2 // A0
+ampeg_release=1.3 // A0
 hicc24=126
 volume_oncc24=-48
 volume_curvecc24=0  // 0 to 1 (Linear); see https://sfzformat.com/headers/curve/
@@ -223,6 +223,12 @@ volume_curvecc24=0  // 0 to 1 (Linear); see https://sfzformat.com/headers/curve/
 <region> sample=$SAMPLES/027_D#1v15.flac volume=+0.00 lokey=26 hikey=26 lovel=112 hivel=119 pitch_keycenter=27
 <region> sample=$SAMPLES/027_D#1v16.flac volume=-0.10 lokey=26 hikey=26 lovel=120 pitch_keycenter=27
 
+<master> ampeg_release_oncc72=2
+ampeg_release=1.15 // D#1
+hicc24=126
+volume_oncc24=-48
+volume_curvecc24=0  // 0 to 1 (Linear); see https://sfzformat.com/headers/curve/
+
 <group> tune=0 offset=768 group=27 // offset=768-720 // key_group=27 [D#1]
 <region> sample=$SAMPLES/027_D#1v01.flac volume=+0.00 lokey=27 hikey=27 lovel=2 hivel=26 pitch_keycenter=27
 <region> sample=$SAMPLES/027_D#1v02.flac volume=+0.00 lokey=27 hikey=27 lovel=27 hivel=32 pitch_keycenter=27
@@ -240,12 +246,6 @@ volume_curvecc24=0  // 0 to 1 (Linear); see https://sfzformat.com/headers/curve/
 <region> sample=$SAMPLES/027_D#1v14.flac volume=+0.00 lokey=27 hikey=27 lovel=104 hivel=111 pitch_keycenter=27
 <region> sample=$SAMPLES/027_D#1v15.flac volume=+0.00 lokey=27 hikey=27 lovel=112 hivel=119 pitch_keycenter=27
 <region> sample=$SAMPLES/027_D#1v16.flac volume=+0.00 lokey=27 hikey=27 lovel=120 pitch_keycenter=27
-
-<master> ampeg_release_oncc72=2
-ampeg_release=1.1 // E1
-hicc24=126
-volume_oncc24=-48
-volume_curvecc24=0  // 0 to 1 (Linear); see https://sfzformat.com/headers/curve/
 
 <group> tune=-2 offset=768 group=28 // offset=768-763 // key_group=28 [E1]
 <region> sample=$SAMPLES/027_D#1v01.flac volume=+0.10 lokey=28 hikey=28 lovel=2 hivel=26 pitch_keycenter=27
@@ -336,6 +336,12 @@ volume_curvecc24=0  // 0 to 1 (Linear); see https://sfzformat.com/headers/curve/
 <region> sample=$SAMPLES/033_A1v14.flac volume=+0.00 lokey=32 hikey=32 lovel=104 hivel=111 pitch_keycenter=33
 <region> sample=$SAMPLES/033_A1v15.flac volume=-0.10 lokey=32 hikey=32 lovel=112 hivel=119 pitch_keycenter=33
 <region> sample=$SAMPLES/033_A1v16.flac volume=+0.00 lokey=32 hikey=32 lovel=120 pitch_keycenter=33
+
+<master> ampeg_release_oncc72=2
+ampeg_release=0.95 // E1
+hicc24=126
+volume_oncc24=-48
+volume_curvecc24=0  // 0 to 1 (Linear); see https://sfzformat.com/headers/curve/
 
 <group> tune=0 offset=768 group=33 // offset=768-720 // key_group=33 [A1]
 <region> sample=$SAMPLES/033_A1v01.flac volume=+0.00 lokey=33 hikey=33 lovel=2 hivel=26 pitch_keycenter=33
@@ -445,6 +451,12 @@ volume_curvecc24=0  // 0 to 1 (Linear); see https://sfzformat.com/headers/curve/
 <region> sample=$SAMPLES/039_D#2v15.flac volume=-0.20 lokey=38 hikey=38 lovel=112 hivel=119 pitch_keycenter=39
 <region> sample=$SAMPLES/039_D#2v16.flac volume=-0.10 lokey=38 hikey=38 lovel=120 pitch_keycenter=39
 
+<master> ampeg_release_oncc72=2
+ampeg_release=0.85 // D#2
+hicc24=126
+volume_oncc24=-48
+volume_curvecc24=0  // 0 to 1 (Linear); see https://sfzformat.com/headers/curve/
+
 <group> tune=0 offset=768 group=39 // offset=768-720 // key_group=39 [D#2]
 <region> sample=$SAMPLES/039_D#2v01.flac volume=+0.00 lokey=39 hikey=39 lovel=2 hivel=26 pitch_keycenter=39
 <region> sample=$SAMPLES/039_D#2v02.flac volume=+0.00 lokey=39 hikey=39 lovel=27 hivel=32 pitch_keycenter=39
@@ -462,12 +474,6 @@ volume_curvecc24=0  // 0 to 1 (Linear); see https://sfzformat.com/headers/curve/
 <region> sample=$SAMPLES/039_D#2v14.flac volume=+0.00 lokey=39 hikey=39 lovel=104 hivel=111 pitch_keycenter=39
 <region> sample=$SAMPLES/039_D#2v15.flac volume=+0.00 lokey=39 hikey=39 lovel=112 hivel=119 pitch_keycenter=39
 <region> sample=$SAMPLES/039_D#2v16.flac volume=+0.00 lokey=39 hikey=39 lovel=120 pitch_keycenter=39
-
-<master> ampeg_release_oncc72=2
-ampeg_release=.85 // E2
-hicc24=126
-volume_oncc24=-48
-volume_curvecc24=0  // 0 to 1 (Linear); see https://sfzformat.com/headers/curve/
 
 <group> tune=+1 offset=768 group=40 // offset=768-763 // key_group=40 [E2]
 <region> sample=$SAMPLES/039_D#2v01.flac volume=+0.10 lokey=40 hikey=40 lovel=2 hivel=26 pitch_keycenter=39
@@ -673,6 +679,12 @@ volume_curvecc24=0  // 0 to 1 (Linear); see https://sfzformat.com/headers/curve/
 <region> sample=$SAMPLES/051_D#3v15.flac volume=-0.10 lokey=50 hikey=50 lovel=112 hivel=119 pitch_keycenter=51
 <region> sample=$SAMPLES/051_D#3v16.flac volume=-0.20 lokey=50 hikey=50 lovel=120 pitch_keycenter=51
 
+<master> ampeg_release_oncc72=2
+ampeg_release=0.60 // D#3
+hicc24=126
+volume_oncc24=-48
+volume_curvecc24=0  // 0 to 1 (Linear); see https://sfzformat.com/headers/curve/
+
 <group> tune=0 offset=768 group=51 // offset=768-720 // key_group=51 [D#3]
 <region> sample=$SAMPLES/051_D#3v01.flac volume=+0.00 lokey=51 hikey=51 lovel=2 hivel=26 pitch_keycenter=51
 <region> sample=$SAMPLES/051_D#3v02.flac volume=+0.00 lokey=51 hikey=51 lovel=27 hivel=32 pitch_keycenter=51
@@ -690,12 +702,6 @@ volume_curvecc24=0  // 0 to 1 (Linear); see https://sfzformat.com/headers/curve/
 <region> sample=$SAMPLES/051_D#3v14.flac volume=+0.00 lokey=51 hikey=51 lovel=104 hivel=111 pitch_keycenter=51
 <region> sample=$SAMPLES/051_D#3v15.flac volume=+0.00 lokey=51 hikey=51 lovel=112 hivel=119 pitch_keycenter=51
 <region> sample=$SAMPLES/051_D#3v16.flac volume=+0.00 lokey=51 hikey=51 lovel=120 pitch_keycenter=51
-
-<master> ampeg_release_oncc72=2
-ampeg_release=.60 // E3
-hicc24=126
-volume_oncc24=-48
-volume_curvecc24=0  // 0 to 1 (Linear); see https://sfzformat.com/headers/curve/
 
 <group> tune=+1 offset=768 group=52 // offset=768-763 // key_group=52 [E3]
 <region> sample=$SAMPLES/051_D#3v01.flac volume=+0.10 lokey=52 hikey=52 lovel=2 hivel=26 pitch_keycenter=51
@@ -901,6 +907,12 @@ volume_curvecc24=0  // 0 to 1 (Linear); see https://sfzformat.com/headers/curve/
 <region> sample=$SAMPLES/063_D#4v15.flac volume=-0.20 lokey=62 hikey=62 lovel=112 hivel=119 pitch_keycenter=63
 <region> sample=$SAMPLES/063_D#4v16.flac volume=-0.20 lokey=62 hikey=62 lovel=120 pitch_keycenter=63
 
+<master> ampeg_release_oncc72=2
+ampeg_release=0.47 // D#4
+hicc24=126
+volume_oncc24=-48
+volume_curvecc24=0  // 0 to 1 (Linear); see https://sfzformat.com/headers/curve/
+
 <group> tune=0 offset=768 group=63 // offset=768-720 // key_group=63 [D#4]
 <region> sample=$SAMPLES/063_D#4v01.flac volume=+0.00 lokey=63 hikey=63 lovel=2 hivel=26 pitch_keycenter=63
 <region> sample=$SAMPLES/063_D#4v02.flac volume=+0.00 lokey=63 hikey=63 lovel=27 hivel=32 pitch_keycenter=63
@@ -918,12 +930,6 @@ volume_curvecc24=0  // 0 to 1 (Linear); see https://sfzformat.com/headers/curve/
 <region> sample=$SAMPLES/063_D#4v14.flac volume=+0.00 lokey=63 hikey=63 lovel=104 hivel=111 pitch_keycenter=63
 <region> sample=$SAMPLES/063_D#4v15.flac volume=+0.00 lokey=63 hikey=63 lovel=112 hivel=119 pitch_keycenter=63
 <region> sample=$SAMPLES/063_D#4v16.flac volume=+0.00 lokey=63 hikey=63 lovel=120 pitch_keycenter=63
-
-<master> ampeg_release_oncc72=2
-ampeg_release=.53 // E4
-hicc24=126
-volume_oncc24=-48
-volume_curvecc24=0  // 0 to 1 (Linear); see https://sfzformat.com/headers/curve/
 
 <group> tune=0 offset=768 group=64 // offset=768-763 // key_group=64 [E4]
 <region> sample=$SAMPLES/063_D#4v01.flac volume=+0.20 lokey=64 hikey=64 lovel=2 hivel=26 pitch_keycenter=63
@@ -1129,6 +1135,12 @@ volume_curvecc24=0  // 0 to 1 (Linear); see https://sfzformat.com/headers/curve/
 <region> sample=$SAMPLES/075_D#5v15.flac volume=-0.13 lokey=74 hikey=74 lovel=112 hivel=119 pitch_keycenter=75
 <region> sample=$SAMPLES/075_D#5v16.flac volume=-0.13 lokey=74 hikey=74 lovel=120 pitch_keycenter=75
 
+<master> ampeg_release_oncc72=2
+ampeg_release=0.41 // D#5
+hicc24=126
+volume_oncc24=-48
+volume_curvecc24=0  // 0 to 1 (Linear); see https://sfzformat.com/headers/curve/
+
 <group> tune=0 offset=768 group=75 // offset=768-720 // key_group=75 [D#5]
 <region> sample=$SAMPLES/075_D#5v01.flac volume=+0.00 lokey=75 hikey=75 lovel=2 hivel=26 pitch_keycenter=75
 <region> sample=$SAMPLES/075_D#5v02.flac volume=+0.00 lokey=75 hikey=75 lovel=27 hivel=32 pitch_keycenter=75
@@ -1146,12 +1158,6 @@ volume_curvecc24=0  // 0 to 1 (Linear); see https://sfzformat.com/headers/curve/
 <region> sample=$SAMPLES/075_D#5v14.flac volume=+0.00 lokey=75 hikey=75 lovel=104 hivel=111 pitch_keycenter=75
 <region> sample=$SAMPLES/075_D#5v15.flac volume=+0.00 lokey=75 hikey=75 lovel=112 hivel=119 pitch_keycenter=75
 <region> sample=$SAMPLES/075_D#5v16.flac volume=+0.00 lokey=75 hikey=75 lovel=120 pitch_keycenter=75
-
-<master> ampeg_release_oncc72=2
-ampeg_release=.42 // E5
-hicc24=126
-volume_oncc24=-48
-volume_curvecc24=0  // 0 to 1 (Linear); see https://sfzformat.com/headers/curve/
 
 <group> tune=0 offset=768 group=76 // offset=768-763 // key_group=76 [E5]
 <region> sample=$SAMPLES/075_D#5v01.flac volume=+0.07 lokey=76 hikey=76 lovel=2 hivel=26 pitch_keycenter=75
