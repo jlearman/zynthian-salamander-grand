@@ -10,7 +10,7 @@ This sampleset is compressed to FLAC to reduce filespace footprint.
 It's suitable for use on Zynthian, but not limited to it.
 
 It has been tested using Sforzando V2.124 on Windows and Sfizz on Zynthian
-Vangelis release.  It's currently based on Accurate Salamander Grand V6.2e.
+Vangelis release.  It's currently based on Accurate Salamander Grand V6.3.
 
 ## Features and controls
 
@@ -55,7 +55,7 @@ pieces with many notes ringing at once. Each feature adds two voices per note
 
 ## Origin and Changes
 
-This sampleset was derived from the 6.2e version of the Salamander Grand
+This sampleset was derived from the 6.3 version of the Salamander Grand
 by the Accurate Salamander Grand Project at
 https://www.ir.isas.jaxa.jp/~cyamauch/AccurateSalamander/ .
 See README.cyamauch.txt for details, some of which don't apply to this sampleset.
